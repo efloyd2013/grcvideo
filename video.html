@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fixed-Width Page</title>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    } @font-face {
+        font-family: Georgia;
+        src: url(Georgia.ttf);
+    } body {
+        background: whitesmoke;
+    } #page {
+        width: 1024px;
+        height: 1325px;
+        background: white;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        margin: 24px auto;
+    } #banner {
+        width: 1024px;
+    } h1 {
+        font: 48pt/1.4em 'Lobster';
+        text-align: center;
+        margin: 54px 0 0 0;
+        color: maroon;
+        text-shadow: 2px 3px 6px darkgray;
+    } p {
+        font: 14pt/1.4em Georgia;
+        width: 768px;
+        margin: 24px auto;
+    } .float-left {
+        width: 300px;
+        float: left;
+        margin: 0 24px 0 0;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    } ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 14pt/2.0em Georgia;
+        list-style: none;
+        float: left;
+        width: 50%;
+        height: 40px;
+        text-align: center;
+        background: rgba(169,225,245,0.80);
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } a li:hover {
+        background: rgba(169,225,245,0.50);
+    } #arrow {
+        width: 75px;
+        height: 75px;
+        margin: -100px 0 0 900px;
+        display: block;
+    }
+</style>
+</head>
+
+<body>
+    <div id="page">
+        <img id="banner" src="louvre.jpg" />
+        <ul>
+			<a href="index.html">
+            <li>Home</li></a>
+            <li>The Effiel Tower</li>
+        </ul>
+		<!-- Local or Relative Link -->
+        <h1>The Infamous Louvre</h1>
+        <p><img class="float-left" src="crown.jpg" />
+			<!-- Absolute or GLobal Link -->
+			The crown displayed at the <a href="https://www.louvre.fr/en" target="_blank">Louvre</a> Museum in Paris, most famously associated with Napoleon Bonaparte, is a remarkable symbol of power, legacy, and historical transformation in France. Known as the Crown of Napoleon, it was created for his self-coronation as Emperor of the French on December 2, 1804, in a lavish ceremony at Notre-Dame Cathedral. In a powerful and symbolic act, Napoleon took the crown from the hands of Pope Pius VII and placed it on his own head, asserting that his authority came not from the Church but from himself. Unlike the traditional crowns of the ancien régime, Napoleon’s crown was designed in the neoclassical style, inspired by the laurel wreaths worn by Roman emperors, and was crafted in gold with motifs of oak and laurel leaves, which symbolized strength and victory. </p>
+			<video width="640" height="360"
+			controls poster= "vidposter.jpg">
+				<source src="parisvid.MOV">
+				</video>
+	<a href="#banner">
+    <img id="arrow" src="arrow.png" />
+	</a>
+    </div>
+</body>
+</html>
